@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --fb-bg: #F0F2F5;
+    --fb-card: #FFFFFF;
+    --fb-blue: #0866FF;
+    --fb-blue-hover: #0055E5;
+    --fb-text: #050505;
+    --fb-text-secondary: #65676B;
+    --fb-divider: #CED0D4;
+    --fb-hover: #F2F2F2;
+    --fb-btn-secondary: #E4E6EB;
+    --fb-btn-secondary-hover: #D8DADF;
+    --fb-active-nav: #E7F3FF;
+  }
+
+  html,
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "DM Sans", sans-serif;
+    background-color: #F0F2F5;
+    color: #050505;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Plus Jakarta Sans", Helvetica, Arial, sans-serif;
+  }
+
+  .font-mono-num {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.fb-card {
+  background-color: #FFFFFF;
+  border-radius: 0px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+@media (min-width: 640px) {
+  .fb-card {
+    border-radius: 8px;
+  }
+}
+
+.fb-popover {
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  border: 1px solid #E4E6EB;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2), 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.fb-btn-primary {
+  background-color: #0866FF;
+  color: #FFFFFF;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background-color 150ms ease;
+}
+
+.fb-btn-primary:hover {
+  background-color: #0055E5;
+}
+
+.fb-btn-secondary {
+  background-color: #E4E6EB;
+  color: #050505;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background-color 150ms ease;
+}
+
+.fb-btn-secondary:hover {
+  background-color: #D8DADF;
+}
+
+.fb-btn-tint {
+  background-color: #E7F3FF;
+  color: #0866FF;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background-color 150ms ease;
+}
+
+.fb-btn-tint:hover {
+  background-color: #DCEBFF;
+}
+
+.fb-input {
+  background-color: #FFFFFF;
+  border: 1px solid #CED0D4;
+  border-radius: 6px;
+  color: #050505;
+  outline: none;
+  transition: border-color 150ms ease;
+}
+
+.fb-input:focus {
+  border-color: #0866FF;
+}
+
+.fb-divider {
+  border-top: 1px solid #CED0D4;
+}
+
+.fb-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.fb-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 9999px;
+}
+
+.fb-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

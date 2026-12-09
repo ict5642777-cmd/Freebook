@@ -1,0 +1,6 @@
+{
+  "name": "Freebook",
+  "description": "Freebook Creator Economy, Professional Dashboard, Monetization, Ads Manager, Business Suite, and Enterprise Administration Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
